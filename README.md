@@ -1,16 +1,62 @@
-# React + Vite
+# GetDone — Service Provider and Job Management Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+GetDone connects customers with workers and manages service-based jobs. Built during the CED, Anna University Full Stack Development internship. The repository contains React components for authentication, dashboards, job posting/search, chat, wallet, payments, live tracking, ratings, and admin workflows, with Supabase SQL files.
 
-Currently, two official plugins are available:
+![React.js](https://img.shields.io/badge/React.js-blue) ![Vite](https://img.shields.io/badge/Vite-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-blue) ![Supabase](https://img.shields.io/badge/Supabase-blue)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 👩‍💻 About the Developer
 
-## React Compilers
+**Indhu K** — Aspiring Java Developer, B.E. Computer Science and Engineering student at Meenakshi College of Engineering, Chennai. Currently learning Spring Boot and AWS through hands-on projects.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
+- GitHub: https://github.com/indhu810
+- AWS Builder Center: https://builder.aws.com/community/@indhucloud10/
 
-## Expanding the ESLint configuration
+## ✨ Features / Highlights
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Authentication: login, register, forgot/reset password, protected/admin routes
+- Customer and worker profiles, account dashboard
+- Post jobs, search/find jobs, saved jobs, applications
+- Chat, notifications, ratings
+- Wallet, payments, invoices, withdrawals
+- Live tracking map and status tracker
+- Admin dashboard and SQL schema/migrations
+
+## 🛠️ Tech Stack
+
+| Area | Technology |
+|---|---|
+| Technologies | React.js, Vite, JavaScript, Supabase, SQL, CSS |
+| Tools | Git, GitHub |
+
+## 📂 Repository Contents
+
+Many `.jsx` components, server/helper `.js` files, SQL files, `package.json`, `vite.config.js`, PRD and upgrade notes. Note: keep secrets only in `.env` locally; never commit real keys.
+
+## 📚 What I Learned
+
+- Building and documenting projects in public on GitHub
+- Practicing React.js through hands-on work
+- Organizing project files, screenshots, and documentation
+
+## 🎯 Use Cases
+
+- Portfolio evidence of hands-on learning for Java fresher / internship applications
+- Revision material for interviews and concepts
+- Foundation for future, larger projects
+
+## 🚀 Future Improvements
+
+- Add more features and cleaner structure as I learn
+- Add run instructions and screenshots where missing
+- Connect with backend/cloud (Spring Boot, AWS) in future versions
+
+## 📬 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
+- GitHub: https://github.com/indhu810
+- Repository: https://github.com/indhu810/GetDone
+
+---
+
+⭐ Thank you for visiting this repository!
